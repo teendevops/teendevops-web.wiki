@@ -1,1 +1,1 @@
-Welcome to the codeday-team wiki!
+Welcome to the teendevops wiki!
